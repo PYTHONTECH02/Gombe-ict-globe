@@ -18,3 +18,15 @@ expertMode = true
 [postMerge]
 path = "scripts/post-merge.sh"
 timeoutMs = 20000
+
+[userenv]
+
+[userenv.shared]
+VITE_SUPABASE_URL = "https://mrlftterlytsjiczkcgy.supabase.co"
+VITE_SUPABASE_ANON_KEY = "sb_publishable_CUnnF6X8Hi3NkPq_XtiKiA_TyhDWQHH"
+VITE_GOOGLE_CLIENT_ID = "282622783618-gcdnu3ek0sqg61r3vlj8ubvmot04iofd.apps.googleusercontent.com"
+VITE_SUPER_ADMIN_EMAIL = "hpro453176@gmail.com"
+
+[[ports]]
+localPort = 20671
+externalPort = 80

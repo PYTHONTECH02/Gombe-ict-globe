@@ -28,5 +28,13 @@ VITE_GOOGLE_CLIENT_ID = "282622783618-gcdnu3ek0sqg61r3vlj8ubvmot04iofd.apps.goog
 VITE_SUPER_ADMIN_EMAIL = "hpro453176@gmail.com"
 
 [[ports]]
+localPort = 8080
+externalPort = 8080
+
+[[ports]]
+localPort = 8081
+externalPort = 8081
+
+[[ports]]
 localPort = 20671
 externalPort = 80
